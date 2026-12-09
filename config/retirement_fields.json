@@ -1,0 +1,8 @@
+{
+  "_comment": "Map friendly labels to Azure DevOps field reference names. Find reference names with: python -m retirement.read_work_item <id> --all-fields",
+  "fields": {
+    "Retirement date": "",
+    "Publish title plan": "",
+    "Course ID": ""
+  }
+}
